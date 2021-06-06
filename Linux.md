@@ -9,10 +9,15 @@ Linx Important Tips:
 * `ls -s <directory/file> <softlink>`
 ### Linux Permission
 The leftmost digit represents the owner. The middle digit represents the group. The rightmost digit represents the others
+
 0: No permission
+
 1: Execute permission
+
 2: Write permission
+
 3: Write and execute permissions
+
 4: Read permission
 5: Read and execute permissions
 6: Read and write permissions
