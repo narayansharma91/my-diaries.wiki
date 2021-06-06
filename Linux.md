@@ -1,8 +1,8 @@
 * Important Linux Commands
-* Linux Permission
+* [Linux Permission](https://github.com/narayansharma91/my-diaries/wiki/Linux#linux-permission)
 
 Important Linux Commands:
-# Important Basics Commands:
+### Important Linux Commands:
 * `pwd`: print working directory (absolute path)
 * `cal`: Display Current month calendar
 * `ls`: list the files and directory (eg. `ls /home/narayan/`)
