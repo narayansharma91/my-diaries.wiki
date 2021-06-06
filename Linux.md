@@ -4,7 +4,17 @@ Linx Important Tips:
 * `cal`: Display Current month calendar
 * `ls`: list the files and directory (eg. `ls /home/narayan/`)
 * `cd` : change the directory location.
-* * `cd -` : go to previous directory
-* * `cd /` : go to root directory
-## Create Softlink 
+ * `cd -` : go to previous directory
+ * `cd /` : go to root directory
 * `ls -s <directory/file> <softlink>`
+### Linux Permission
+The leftmost digit represents the owner. The middle digit represents the group. The rightmost digit represents the others
+0: No permission
+1: Execute permission
+2: Write permission
+3: Write and execute permissions
+4: Read permission
+5: Read and execute permissions
+6: Read and write permissions
+7: Read, write and execute permissions
+eg. chmod -R 644 (read & write permission for owner, read permission to group & read permission to other)
