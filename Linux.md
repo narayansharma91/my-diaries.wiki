@@ -1,4 +1,4 @@
-* Important Linux Commands
+* [Important Linux Commands](https://github.com/narayansharma91/my-diaries/wiki/Linux#important-linux-commands)
 * [Linux Permission](https://github.com/narayansharma91/my-diaries/wiki/Linux#linux-permission)
 
 Important Linux Commands:
