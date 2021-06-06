@@ -1,4 +1,7 @@
-Linx Important Tips:
+* Important Linux Commands
+* Linux Permission
+
+Important Linux Commands:
 # Important Basics Commands:
 * `pwd`: print working directory (absolute path)
 * `cal`: Display Current month calendar
@@ -18,4 +21,5 @@ The leftmost digit represents the owner. The middle digit represents the group. 
 * 5: Read and execute permissions
 * 6: Read and write permissions
 * 7: Read, write and execute permissions
+
 eg. chmod -R 644 (read & write permission for owner, read permission to group & read permission to other)
