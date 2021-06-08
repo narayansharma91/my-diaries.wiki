@@ -30,3 +30,6 @@ You can search the files/directory using the find command in a various ways.
 * `find <directory> -type <file/directory> -name <flename>`: find the file or directory on with given name in given directory.
    
   * `find . -type f -name test.txt`: find the test.txt file only in the current directory.
+  * `find . -type d -name "project*"`: find the directory start which name starts with the project.
+  * `find . -type f -perm 0644 -print`: find the files which permission is set 644.
+  * `find . -type f -name text.txt -exec rm -f`: find the file with text.txt and run the Linux command (eg. remove file)
