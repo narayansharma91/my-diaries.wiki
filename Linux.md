@@ -1,5 +1,6 @@
 * [Important Linux Commands](https://github.com/narayansharma91/my-diaries/wiki/Linux#important-linux-commands)
 * [Linux Permission](https://github.com/narayansharma91/my-diaries/wiki/Linux#linux-permission)
+* [Find Commands](https://github.com/narayansharma91/my-diaries/wiki/Linux#find-commands)
 
 Important Linux Commands:
 ### Important Linux Commands:
@@ -27,4 +28,5 @@ eg. chmod -R 644 (read & write permission for owner, read permission to group & 
 ### Find Commands
 You can search the files/directory using the find command in a various ways.
 * `find <directory> -type <file/directory> -name <flename>`: find the file or directory on with given name in given directory.
-   `eg: find . -type f -name test.txt`
+   
+  * `find . -type f -name test.txt`: find the test.txt file only in the current directory.
