@@ -23,3 +23,8 @@ The leftmost digit represents the owner. The middle digit represents the group. 
 * 7: Read, write and execute permissions
 
 eg. chmod -R 644 (read & write permission for owner, read permission to group & read permission to other)
+
+### Find Commands
+You can search the files/directory using the find command in a various ways.
+* `find <directory> -type <file/directory> -name <flename>`: find the file or directory on with given name in given directory.
+   `eg: find . -type f -name test.txt`
