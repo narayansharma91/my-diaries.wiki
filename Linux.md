@@ -10,7 +10,12 @@ Important Linux Commands:
 * `cd` : change the directory location.
  * `cd -` : go to previous directory
  * `cd /` : go to root directory
-* `ls -s <directory/file> <softlink>`
+* `ls -s <directory/file> <softlink>`: create softlink of the file or directory
+* `which <application/binary>`: eg. `which firefox` identify the location of executable file for specified binary.
+* `ps -ef | grep "node"`: find the process started with node.
+* `hostname`: get system hostname
+* `top`: get top process and CPU & memory useses by each process.
+
 ### Linux Permission
 The leftmost digit represents the owner. The middle digit represents the group. The rightmost digit represents the others
 
@@ -32,4 +37,8 @@ You can search the files/directory using the find command in a various ways.
   * `find . -type f -name test.txt`: find the test.txt file only in the current directory.
   * `find . -type d -name "project*"`: find the directory start which name starts with the project.
   * `find . -type f -perm 0644 -print`: find the files which permission is set 644.
-  * `find . -type f -name text.txt -exec rm -f`: find the file with text.txt and run the Linux command (eg. remove file)
+  * `find . -type f -name text.txt -exec rm -f`: find the file with text.txt and run the Linux command (eg. remove the file)
+
+For details: https://www.tecmint.com/35-practical-examples-of-linux-find-command/
+
+### 
