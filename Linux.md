@@ -1,6 +1,7 @@
 * [Important Linux Commands](https://github.com/narayansharma91/my-diaries/wiki/Linux#important-linux-commands)
 * [Linux Permission](https://github.com/narayansharma91/my-diaries/wiki/Linux#linux-permission)
 * [Find Commands](https://github.com/narayansharma91/my-diaries/wiki/Linux#find-commands)
+* [GREP Commands](https://github.com/narayansharma91/my-diaries/wiki/Linux#grep-commands)
 
 Important Linux Commands:
 ### Important Linux Commands:
@@ -15,6 +16,7 @@ Important Linux Commands:
 * `ps -ef | grep "node"`: find the process started with node.
 * `hostname`: get system hostname
 * `top`: get top process and CPU & memory useses by each process.
+* `tree`: view directory/file hierarchy structure. 
 
 ### Linux Permission
 The leftmost digit represents the owner. The middle digit represents the group. The rightmost digit represents the others
@@ -41,4 +43,15 @@ You can search the files/directory using the find command in a various ways.
 
 For details: https://www.tecmint.com/35-practical-examples-of-linux-find-command/
 
-### 
+### GREP Commands
+find the text in a file.
+* `grep "<text>" <filename>`: find the specific text in given file.
+* `grep -n "hi" filename.txt`: find the hi text and print the line number of the file.
+
+### Cat Commands
+used to read the files
+* `cat -n <filename>`: display content of file with line number.
+* `cat -b <filename`: display content of the file with the line number for non-blank content.
+
+
+
